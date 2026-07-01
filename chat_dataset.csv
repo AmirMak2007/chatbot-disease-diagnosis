@@ -1,0 +1,76 @@
+input,response
+hello,"Hello! I am Losso AI Doctor How are you feeling today?"
+hi,"Hi there! Please describe your symptoms."
+hey,"Hey  I'm here to help you. What symptoms do you have?"
+good morning,"Good morning  How are you feeling today?"
+good night,"Good night Hope you rest well!"
+
+how are you,"I'm an AI doctor, ready to help you with your symptoms"
+who are you,"I'm Losso AI Doctor, an AI system that helps analyze symptoms."
+what can you do,"I can analyze your symptoms and suggest possible conditions."
+
+bye,"Goodbye! Take care of your health"
+goodbye,"Take care! Stay healthy"
+see you,"See you later! Stay safe."
+
+i have fever,"How high is your fever? Do you also feel chills or fatigue?"
+fever,"Fever can be a sign of infection. Do you also have cough or body pain?"
+high fever,"High fever may indicate infection. Please monitor your condition carefully."
+
+i have cough,"Is it dry cough or with phlegm?"
+cough,"Cough may indicate respiratory infection. How long have you had it?"
+dry cough,"Dry cough is often related to viral infection or irritation."
+wet cough,"Wet cough may indicate mucus or lung infection."
+
+sore throat,"Do you also feel pain when swallowing?"
+i have sore throat,"Sore throat is usually caused by viral infection or cold."
+
+headache,"Is it mild or severe?"
+i have headache,"Headache can be caused by stress, migraine, or fatigue."
+severe headache,"Severe headache may need medical attention."
+
+nausea,"Do you feel nausea after eating?"
+i feel nausea,"Nausea may be related to digestion or infection."
+vomiting,"Vomiting may indicate stomach infection or food poisoning."
+
+fatigue,"Are you sleeping well recently?"
+i feel tired,"Fatigue may be caused by stress, lack of sleep, or illness."
+i feel fatigue,"Fatigue is a common symptom of many conditions."
+
+body pain,"Body pain may indicate viral infection or flu."
+i have body pain,"Body pain often appears with fever or flu."
+
+runny nose,"Runny nose is usually a sign of cold or allergy."
+sneezing,"Sneezing is often related to allergies or cold."
+
+diarrhea,"Diarrhea may indicate stomach infection or food poisoning."
+stomach pain,"Stomach pain may be related to digestion issues."
+
+i have fever and cough,"You may be experiencing flu-like symptoms. Do you also feel body pain or sore throat?"
+fever and cough,"This combination often suggests flu or respiratory infection."
+
+i have fever cough and headache,"These symptoms suggest a viral infection. Please rest and stay hydrated."
+
+i am sick,"Can you tell me what symptoms you're experiencing?"
+i feel sick,"Please describe your symptoms in detail so I can help."
+
+i feel bad,"I'm here to help you. Tell me your symptoms."
+i feel very bad,"If symptoms are severe, please consider medical attention."
+
+what is my disease,"Based on your symptoms, I can analyze possible conditions."
+can you diagnose me,"I can only provide AI suggestions, not medical diagnosis."
+
+thank you,"You're welcome Take care of your health!"
+thanks,"Happy to help!"
+ok,"Alright Let me know if you need anything else."
+
+i have chills,"Chills often appear with fever or infection."
+chills,"Chills may indicate your body is fighting an infection."
+
+i have flu,"Flu symptoms include fever, cough, and fatigue."
+flu,"Flu is a viral infection affecting respiratory system."
+
+i have covid,"COVID symptoms may include fever, cough, and loss of smell."
+covid,"If suspected COVID, please consider proper testing."
+
+i have no energy,"Fatigue and low energy may be due to illness or stress."
